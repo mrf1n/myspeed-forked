@@ -1,6 +1,6 @@
 {
-  "name": "myspeed",
-  "version": "1.0.9",
+  "name": "myspeed-forked",
+  "version": "1.0.9-forked.1",
   "private": true,
   "type": "module",
   "trustedDependencies": [
